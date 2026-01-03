@@ -1,0 +1,221 @@
+layout:
+  title:
+    en: "H. Saban 1994"
+    he: "ח. סבן 1994"
+  subtitle:
+    en: "Building materials"
+    he: "חומרי בניין"
+  demo:
+    en: "Demo layout"
+    he: "מערך הדגמה"
+  copyright:
+    en: "© {{year}} Nuxt Quasar"
+    he: "© {{year}} נוקסט קואזאר"
+nav:
+  home:
+    en: "Home"
+    he: "דף הבית"
+  products:
+    en: "Products"
+    he: "מוצרים"
+  tools:
+    en: "Tools"
+    he: "כלים"
+  inventory:
+    en: "Inventory"
+    he: "מלאי"
+  login:
+    en: "Login"
+    he: "התחברות"
+  signup:
+    en: "Sign up"
+    he: "הרשמה"
+home:
+  welcome:
+    en: "H. Saban 1994"
+    he: "ח. סבן 1994"
+  intro:
+    en: "Building materials with great service."
+    he: "חומרי בניין עם שירות מעולה."
+  remove:
+    en: "Crafting solid experiences with us."
+    he: "בונים חוויות חזקות איתנו."
+  ctaDocs:
+    en: "Contact"
+    he: "צור קשר"
+  ctaModules:
+    en: "About"
+    he: "אודות"
+  resources:
+    en: "Resources"
+    he: "משאבים"
+  galleryTitle:
+    en: "Materials in action"
+    he: "חומרים בפעולה"
+  galleryAlt1:
+    en: "Cement blocks stacked on site"
+    he: "בלוקי בטון באתר"
+  galleryAlt2:
+    en: "Steel beams and construction crane"
+    he: "קורות פלדה ומנוף"
+  galleryAlt3:
+    en: "Hand tools on a workbench"
+    he: "כלי עבודה על ספסל"
+  galleryAlt4:
+    en: "Fresh concrete pour at a build"
+    he: "יציקת בטון טרי"
+  galleryAlt5:
+    en: "Construction crane over building frame"
+    he: "מנוף בנייה מעל שלד"
+  aboutTitle:
+    en: "About us"
+    he: "עלינו"
+  aboutBody:
+    en: "Decades of experience supplying cement, steel, tools, plumbing, and electrical goods across Israel."
+    he: "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל ברחבי ישראל."
+  contactTitle:
+    en: "Contact"
+    he: "יצירת קשר"
+  contactPhone:
+    en: "Call"
+    he: "טלפון"
+  contactEmail:
+    en: "Email"
+    he: "אימייל"
+  contactAddress:
+    en: "Visit"
+    he: "ביקור"
+  contactPhoneValue:
+    en: "+972-50-000-0000"
+    he: "+972-50-000-0000"
+  contactEmailValue:
+    en: "info@hsaban1994.co.il"
+    he: "info@hsaban1994.co.il"
+  contactAddressValue:
+    en: "Industrial Zone, Israel"
+    he: "אזור תעשייה, ישראל"
+  inventory:
+    title:
+      en: "Inventory demo"
+      he: "דמו מלאי"
+    total:
+      en: "Total"
+      he: "סה\"כ"
+    each:
+      en: "Adjust quantity"
+      he: "עדכון כמות"
+    items:
+      sand:
+        en: "Sand"
+        he: "חול"
+      cement:
+        en: "Cement"
+        he: "מלט"
+      gravel:
+        en: "Gravel"
+        he: "חצץ"
+  categoriesTitle:
+    en: "Top categories"
+    he: "קטגוריות מובילות"
+  categories:
+    cement:
+      label:
+        en: "Cement & aggregates"
+        he: "מלט ואגרגטים"
+      desc:
+        en: "Bags, blocks, sand, gravel"
+        he: "שקים, בלוקים, חול, חצץ"
+    steel:
+      label:
+        en: "Steel & rebar"
+        he: "פלדה וברזל"
+      desc:
+        en: "Reinforcement bars and mesh"
+        he: "מוטות זיון ורשתות"
+    tools:
+      label:
+        en: "Tools & hardware"
+        he: "כלי עבודה"
+      desc:
+        en: "Hand tools, power tools, fasteners"
+        he: "כלי יד, חשמל, מקדחים"
+    paint:
+      label:
+        en: "Paint & finishing"
+        he: "צבע וגמר"
+      desc:
+        en: "Interior, exterior, primers"
+        he: "פנים, חוץ, יסודות"
+    plumbing:
+      label:
+        en: "Plumbing"
+        he: "אינסטלציה"
+      desc:
+        en: "Pipes, fittings, valves"
+        he: "צינורות, מחברים, ברזים"
+    electrical:
+      label:
+        en: "Electrical"
+        he: "חשמל"
+      desc:
+        en: "Wiring, panels, lighting"
+        he: "חיווט, לוחות, תאורה"
+login:
+  title:
+    en: "Login"
+    he: "התחברות"
+  subtitle:
+    en: "Access your account"
+    he: "גישה לחשבון"
+  email:
+    en: "Email"
+    he: "אימייל"
+  password:
+    en: "Password"
+    he: "סיסמה"
+  back:
+    en: "Back"
+    he: "חזרה"
+  submit:
+    en: "Login"
+    he: "כניסה"
+  required:
+    en: "Email and password are required"
+    he: "אימייל וסיסמה נדרשים"
+  failed:
+    en: "Login failed"
+    he: "התחברות נכשלה"
+signup:
+  title:
+    en: "Create account"
+    he: "יצירת חשבון"
+  subtitle:
+    en: "Sign up to get started"
+    he: "הירשם כדי להתחיל"
+  email:
+    en: "Email"
+    he: "אימייל"
+  password:
+    en: "Password"
+    he: "סיסמה"
+  name:
+    en: "Name"
+    he: "שם"
+  back:
+    en: "Back"
+    he: "חזרה"
+  submit:
+    en: "Sign up"
+    he: "הרשמה"
+  required:
+    en: "Name, email, and password are required"
+    he: "נדרשים שם, אימייל וסיסמה"
+  failed:
+    en: "Sign up failed"
+    he: "ההרשמה נכשלה"
+  exists:
+    en: "User already exists"
+    he: "המשתמש כבר קיים"
+  success:
+    en: "Account created"
+    he: "נוצר חשבון"

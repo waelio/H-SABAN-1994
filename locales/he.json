@@ -1,99 +1,196 @@
 {
-  "layout": {
-    "title": "ח.סבן 1994",
-    "subtitle": "חומרי בניין",
-    "demo": "תצוגת הדגמה",
-    "copyright": "© {{year}} נוקסט קואזאר"
-  },
-  "nav": {
-    "home": "דף הבית",
-    "products": "מוצרים",
-    "tools": "כלים",
-    "inventory": "מלאי",
-    "login": "התחברות",
-    "signup": "הרשמה"
-  },
-  "home": {
-    "welcome": "ח.סבן 1994",
-    "intro": "חומרי בניין ושירות מעולה.",
-    "remove": "בונים איתנו חוויות מצוינות.",
-    "ctaDocs": "יצירת קשר",
-    "ctaModules": "אודות",
-    "resources": "משאבים",
-    "galleryTitle": "חומרי בנייה בפעולה",
-    "galleryAlt1": "בלוקי מלט מוערמים באתר",
-    "galleryAlt2": "קורות פלדה ומנוף בנייה",
-    "galleryAlt3": "כלי עבודה על ספסל עבודה",
-    "galleryAlt4": "יציקת בטון טרייה באתר",
-    "galleryAlt5": "מנוף בנייה מעל שלד מבנה",
-    "aboutTitle": "אודות",
-    "aboutBody": "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל בכל הארץ.",
-    "contactTitle": "יצירת קשר",
-    "contactPhone": "טלפון",
-    "contactEmail": "אימייל",
-    "contactAddress": "כתובת",
-    "contactPhoneValue": "+972-50-000-0000",
-    "contactEmailValue": "info@hsaban1994.co.il",
-    "contactAddressValue": "אזור תעשייה, ישראל",
-    "inventory": {
-      "title": "דמו מלאי",
-      "total": "סה\"כ",
-      "each": "עדכון כמות",
-      "items": {
-        "sand": "חול",
-        "cement": "מלט",
-        "gravel": "חצץ"
-      }
+    "layout": {
+        "title": "ח. סבן 1994",
+        "subtitle": "חומרי בניין",
+        "demo": "מערך הדגמה"
     },
-    "categoriesTitle": "קטגוריות מובילות",
-    "categories": {
-      "cement": {
-        "label": "מלט וחצצים",
-        "desc": "שקים, בלוקים, חול וחצץ"
-      },
-      "steel": {
-        "label": "פלדה וברזל",
-        "desc": "ברזל לזיון ורשתות"
-      },
-      "tools": {
-        "label": "כלי עבודה ואביזרים",
-        "desc": "כלים ידניים, חשמליים וברגים"
-      },
-      "paint": {
-        "label": "צבע וגמר",
-        "desc": "פנים, חוץ ופריימרים"
-      },
-      "plumbing": {
-        "label": "אינסטלציה",
-        "desc": "צינורות, מחברים ושסתומים"
-      },
-      "electrical": {
-        "label": "חשמל",
-        "desc": "חיווט, לוחות ותאורה"
-      }
+    "nav": {
+        "home": "דף הבית",
+        "products": "מוצרים",
+        "tools": "כלים",
+        "inventory": "מלאי",
+        "login": "התחברות",
+        "signup": "הרשמה"
+    },
+    "home": {
+        "welcome": "ח. סבן 1994",
+        "intro": "חומרי בניין עם שירות מעולה.",
+        "remove": "בונים חוויות חזקות איתנו.",
+        "ctaDocs": "צור קשר",
+        "ctaModules": "אודות",
+        "resources": "משאבים",
+        "galleryTitle": "חומרים בפעולה",
+        "galleryAlt1": "בלוקי בטון באתר",
+        "galleryAlt2": "קורות פלדה ומנוף",
+        "galleryAlt3": "כלי עבודה על ספסל",
+        "galleryAlt4": "יציקת בטון טרי",
+        "galleryAlt5": "מנוף בנייה מעל שלד",
+        "aboutTitle": "עלינו",
+        "aboutBody": "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל ברחבי ישראל.",
+        "contactTitle": "יצירת קשר",
+        "contactPhone": "טלפון",
+        "contactEmail": "אימייל",
+        "contactAddress": "ביקור",
+        "contactPhoneValue": "+972-50-000-0000",
+        "contactEmailValue": "info@hsaban1994.co.il",
+        "contactAddressValue": "אזור תעשייה, ישראל",
+        "inventory": {
+            "title": "דמו מלאי",
+            "total": "סה""כ",
+            "each": "עדכון כמות",
+            "items": {
+                "sand": "חול",
+                "cement": "מלט",
+                "gravel": "חצץ"
+            }
+        },
+        "categoriesTitle": "קטגוריות מובילות",
+        "categories": {
+            "cement": {
+                "label": "מלט ואגרגטים",
+                "desc": "שקים, בלוקים, חול, חצץ"
+            },
+            "steel": {
+                "label": "פלדה וברזל",
+                "desc": "מוטות זיון ורשתות"
+            },
+            "tools": {
+                "label": "כלי עבודה",
+                "desc": "כלי יד, חשמל, מקדחים"
+            },
+            "paint": {
+                "label": "צבע וגמר",
+                "desc": "פנים, חוץ, יסודות"
+            },
+            "plumbing": {
+                "label": "אינסטלציה",
+                "desc": "צינורות, מחברים, ברזים"
+            },
+            "electrical": {
+                "label": "חשמל",
+                "desc": "חיווט, לוחות, תאורה"
+            }
+        }
+    },
+    "login": {
+        "title": "התחברות",
+        "subtitle": "גישה לחשבון",
+        "email": "אימייל",
+        "password": "סיסמה",
+        "back": "חזרה",
+        "submit": "כניסה",
+        "required": "אימייל וסיסמה נדרשים",
+        "failed": "התחברות נכשלה"
+    },
+    "signup": {
+        "title": "יצירת חשבון",
+        "subtitle": "הירשם כדי להתחיל",
+        "email": "אימייל",
+        "password": "סיסמה",
+        "name": "שם",
+        "back": "חזרה",
+        "submit": "הרשמה",
+        "required": "נדרשים שם, אימייל וסיסמה",
+        "failed": "ההרשמה נכשלה",
+        "exists": "המשתמש כבר קיים",
+        "success": "נוצר חשבון"
     }
-  },
-  "login": {
-    "title": "התחברות",
-    "subtitle": "כניסה לחשבון",
-    "email": "אימייל",
-    "password": "סיסמה",
-    "back": "חזרה",
-    "submit": "התחבר",
-    "required": "נדרש אימייל וסיסמה",
-    "failed": "ההתחברות נכשלה"
-  },
-  "signup": {
-    "title": "יצירת חשבון",
-    "subtitle": "הירשמו כדי להתחיל",
-    "email": "אימייל",
-    "password": "סיסמה",
-    "name": "שם",
-    "back": "חזרה",
-    "submit": "הרשמה",
-    "required": "נדרשים שם, אימייל וסיסמה",
-    "failed": "ההרשמה נכשלה",
-    "exists": "משתמש כבר קיים",
-    "success": "החשבון נוצר"
-  }
+}{
+    "layout": {
+        "title": "ח.סבן 1994",
+        "subtitle": "חומרי בניין",
+        "demo": "תצוגת הדגמה",
+        "copyright": "© {{year}} נוקסט קואזאר"
+    },
+    "nav": {
+        "home": "דף הבית",
+        "products": "מוצרים",
+        "tools": "כלים",
+        "inventory": "מלאי",
+        "login": "התחברות",
+        "signup": "הרשמה"
+    },
+    "home": {
+        "welcome": "ח.סבן 1994",
+        "intro": "חומרי בניין ושירות מעולה.",
+        "remove": "בונים איתנו חוויות מצוינות.",
+        "ctaDocs": "יצירת קשר",
+        "ctaModules": "אודות",
+        "resources": "משאבים",
+        "galleryTitle": "חומרי בנייה בפעולה",
+        "galleryAlt1": "בלוקי מלט מוערמים באתר",
+        "galleryAlt2": "קורות פלדה ומנוף בנייה",
+        "galleryAlt3": "כלי עבודה על ספסל עבודה",
+        "galleryAlt4": "יציקת בטון טרייה באתר",
+        "galleryAlt5": "מנוף בנייה מעל שלד מבנה",
+        "aboutTitle": "אודות",
+        "aboutBody": "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל בכל הארץ.",
+        "contactTitle": "יצירת קשר",
+        "contactPhone": "טלפון",
+        "contactEmail": "אימייל",
+        "contactAddress": "כתובת",
+        "contactPhoneValue": "+972-50-000-0000",
+        "contactEmailValue": "info@hsaban1994.co.il",
+        "contactAddressValue": "אזור תעשייה, ישראל",
+        "inventory": {
+            "title": "דמו מלאי",
+            "total": "סה\"כ",
+            "each": "עדכון כמות",
+            "items": {
+                "sand": "חול",
+                "cement": "מלט",
+                "gravel": "חצץ"
+            }
+        },
+        "categoriesTitle": "קטגוריות מובילות",
+        "categories": {
+            "cement": {
+                "label": "מלט וחצצים",
+                "desc": "שקים, בלוקים, חול וחצץ"
+            },
+            "steel": {
+                "label": "פלדה וברזל",
+                "desc": "ברזל לזיון ורשתות"
+            },
+            "tools": {
+                "label": "כלי עבודה ואביזרים",
+                "desc": "כלים ידניים, חשמליים וברגים"
+            },
+            "paint": {
+                "label": "צבע וגמר",
+                "desc": "פנים, חוץ ופריימרים"
+            },
+            "plumbing": {
+                "label": "אינסטלציה",
+                "desc": "צינורות, מחברים ושסתומים"
+            },
+            "electrical": {
+                "label": "חשמל",
+                "desc": "חיווט, לוחות ותאורה"
+            }
+        }
+    },
+    "login": {
+        "title": "התחברות",
+        "subtitle": "כניסה לחשבון",
+        "email": "אימייל",
+        "password": "סיסמה",
+        "back": "חזרה",
+        "submit": "התחבר",
+        "required": "נדרש אימייל וסיסמה",
+        "failed": "ההתחברות נכשלה"
+    },
+    "signup": {
+        "title": "יצירת חשבון",
+        "subtitle": "הירשמו כדי להתחיל",
+        "email": "אימייל",
+        "password": "סיסמה",
+        "name": "שם",
+        "back": "חזרה",
+        "submit": "הרשמה",
+        "required": "נדרשים שם, אימייל וסיסמה",
+        "failed": "ההרשמה נכשלה",
+        "exists": "משתמש כבר קיים",
+        "success": "החשבון נוצר"
+    }
 }

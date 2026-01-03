@@ -23,5 +23,5 @@ function defineAbilitiesFor(email?: string | null) {
 
 export function useAppAbility() {
   const auth = useAuthStore()
-  return computed(() => defineAbilitiesFor(auth.user.value?.email))
+  return computed(() => defineAbilitiesFor(auth.user?.email || auth.user.value?.email))
 }

@@ -1,99 +1,196 @@
 {
-  "layout": {
-    "title": "H. Saban 1994",
-    "subtitle": "Building materials",
-    "demo": "Demo layout",
-    "copyright": "© {{year}} Nuxt Quasar"
-  },
-  "nav": {
-    "home": "Home",
-    "products": "Products",
-    "tools": "Tools",
-    "inventory": "Inventory",
-    "login": "Login",
-    "signup": "Sign up"
-  },
-  "home": {
-    "welcome": "H. Saban 1994",
-    "intro": "Building materials with great service.",
-    "remove": "Crafting solid experiences with us.",
-    "ctaDocs": "Contact",
-    "ctaModules": "About",
-    "resources": "Resources",
-    "galleryTitle": "Materials in action",
-    "galleryAlt1": "Cement blocks stacked on site",
-    "galleryAlt2": "Steel beams and construction crane",
-    "galleryAlt3": "Hand tools on a workbench",
-    "galleryAlt4": "Fresh concrete pour at a build",
-    "galleryAlt5": "Construction crane over building frame",
-    "aboutTitle": "About us",
-    "aboutBody": "Decades of experience supplying cement, steel, tools, plumbing, and electrical goods across Israel.",
-    "contactTitle": "Contact",
-    "contactPhone": "Call",
-    "contactEmail": "Email",
-    "contactAddress": "Visit",
-    "contactPhoneValue": "+972-50-000-0000",
-    "contactEmailValue": "info@hsaban1994.co.il",
-    "contactAddressValue": "Industrial Zone, Israel",
-    "inventory": {
-      "title": "Inventory demo",
-      "total": "Total",
-      "each": "Adjust quantity",
-      "items": {
-        "sand": "Sand",
-        "cement": "Cement",
-        "gravel": "Gravel"
-      }
+    "layout": {
+        "title": "H. Saban 1994",
+        "subtitle": "Building materials",
+        "demo": "Demo layout"
     },
-    "categoriesTitle": "Top categories",
-    "categories": {
-      "cement": {
-        "label": "Cement & aggregates",
-        "desc": "Bags, blocks, sand, gravel"
-      },
-      "steel": {
-        "label": "Steel & rebar",
-        "desc": "Reinforcement bars and mesh"
-      },
-      "tools": {
-        "label": "Tools & hardware",
-        "desc": "Hand tools, power tools, fasteners"
-      },
-      "paint": {
-        "label": "Paint & finishing",
-        "desc": "Interior, exterior, primers"
-      },
-      "plumbing": {
-        "label": "Plumbing",
-        "desc": "Pipes, fittings, valves"
-      },
-      "electrical": {
-        "label": "Electrical",
-        "desc": "Wiring, panels, lighting"
-      }
+    "nav": {
+        "home": "Home",
+        "products": "Products",
+        "tools": "Tools",
+        "inventory": "Inventory",
+        "login": "Login",
+        "signup": "Sign up"
+    },
+    "home": {
+        "welcome": "H. Saban 1994",
+        "intro": "Building materials with great service.",
+        "remove": "Crafting solid experiences with us.",
+        "ctaDocs": "Contact",
+        "ctaModules": "About",
+        "resources": "Resources",
+        "galleryTitle": "Materials in action",
+        "galleryAlt1": "Cement blocks stacked on site",
+        "galleryAlt2": "Steel beams and construction crane",
+        "galleryAlt3": "Hand tools on a workbench",
+        "galleryAlt4": "Fresh concrete pour at a build",
+        "galleryAlt5": "Construction crane over building frame",
+        "aboutTitle": "About us",
+        "aboutBody": "Decades of experience supplying cement, steel, tools, plumbing, and electrical goods across Israel.",
+        "contactTitle": "Contact",
+        "contactPhone": "Call",
+        "contactEmail": "Email",
+        "contactAddress": "Visit",
+        "contactPhoneValue": "+972-50-000-0000",
+        "contactEmailValue": "info@hsaban1994.co.il",
+        "contactAddressValue": "Industrial Zone, Israel",
+        "inventory": {
+            "title": "Inventory demo",
+            "total": "Total",
+            "each": "Adjust quantity",
+            "items": {
+                "sand": "Sand",
+                "cement": "Cement",
+                "gravel": "Gravel"
+            }
+        },
+        "categoriesTitle": "Top categories",
+        "categories": {
+            "cement": {
+                "label": "Cement & aggregates",
+                "desc": "Bags, blocks, sand, gravel"
+            },
+            "steel": {
+                "label": "Steel & rebar",
+                "desc": "Reinforcement bars and mesh"
+            },
+            "tools": {
+                "label": "Tools & hardware",
+                "desc": "Hand tools, power tools, fasteners"
+            },
+            "paint": {
+                "label": "Paint & finishing",
+                "desc": "Interior, exterior, primers"
+            },
+            "plumbing": {
+                "label": "Plumbing",
+                "desc": "Pipes, fittings, valves"
+            },
+            "electrical": {
+                "label": "Electrical",
+                "desc": "Wiring, panels, lighting"
+            }
+        }
+    },
+    "login": {
+        "title": "Login",
+        "subtitle": "Access your account",
+        "email": "Email",
+        "password": "Password",
+        "back": "Back",
+        "submit": "Login",
+        "required": "Email and password are required",
+        "failed": "Login failed"
+    },
+    "signup": {
+        "title": "Create account",
+        "subtitle": "Sign up to get started",
+        "email": "Email",
+        "password": "Password",
+        "name": "Name",
+        "back": "Back",
+        "submit": "Sign up",
+        "required": "Name, email, and password are required",
+        "failed": "Sign up failed",
+        "exists": "User already exists",
+        "success": "Account created"
     }
-  },
-  "login": {
-    "title": "Login",
-    "subtitle": "Access your account",
-    "email": "Email",
-    "password": "Password",
-    "back": "Back",
-    "submit": "Login",
-    "required": "Email and password are required",
-    "failed": "Login failed"
-  },
-  "signup": {
-    "title": "Create account",
-    "subtitle": "Sign up to get started",
-    "email": "Email",
-    "password": "Password",
-    "name": "Name",
-    "back": "Back",
-    "submit": "Sign up",
-    "required": "Name, email, and password are required",
-    "failed": "Sign up failed",
-    "exists": "User already exists",
-    "success": "Account created"
-  }
+}{
+    "layout": {
+        "title": "H. Saban 1994",
+        "subtitle": "Building materials",
+        "demo": "Demo layout",
+        "copyright": "© {{year}} Nuxt Quasar"
+    },
+    "nav": {
+        "home": "Home",
+        "products": "Products",
+        "tools": "Tools",
+        "inventory": "Inventory",
+        "login": "Login",
+        "signup": "Sign up"
+    },
+    "home": {
+        "welcome": "H. Saban 1994",
+        "intro": "Building materials with great service.",
+        "remove": "Crafting solid experiences with us.",
+        "ctaDocs": "Contact",
+        "ctaModules": "About",
+        "resources": "Resources",
+        "galleryTitle": "Materials in action",
+        "galleryAlt1": "Cement blocks stacked on site",
+        "galleryAlt2": "Steel beams and construction crane",
+        "galleryAlt3": "Hand tools on a workbench",
+        "galleryAlt4": "Fresh concrete pour at a build",
+        "galleryAlt5": "Construction crane over building frame",
+        "aboutTitle": "About us",
+        "aboutBody": "Decades of experience supplying cement, steel, tools, plumbing, and electrical goods across Israel.",
+        "contactTitle": "Contact",
+        "contactPhone": "Call",
+        "contactEmail": "Email",
+        "contactAddress": "Visit",
+        "contactPhoneValue": "+972-50-000-0000",
+        "contactEmailValue": "info@hsaban1994.co.il",
+        "contactAddressValue": "Industrial Zone, Israel",
+        "inventory": {
+            "title": "Inventory demo",
+            "total": "Total",
+            "each": "Adjust quantity",
+            "items": {
+                "sand": "Sand",
+                "cement": "Cement",
+                "gravel": "Gravel"
+            }
+        },
+        "categoriesTitle": "Top categories",
+        "categories": {
+            "cement": {
+                "label": "Cement & aggregates",
+                "desc": "Bags, blocks, sand, gravel"
+            },
+            "steel": {
+                "label": "Steel & rebar",
+                "desc": "Reinforcement bars and mesh"
+            },
+            "tools": {
+                "label": "Tools & hardware",
+                "desc": "Hand tools, power tools, fasteners"
+            },
+            "paint": {
+                "label": "Paint & finishing",
+                "desc": "Interior, exterior, primers"
+            },
+            "plumbing": {
+                "label": "Plumbing",
+                "desc": "Pipes, fittings, valves"
+            },
+            "electrical": {
+                "label": "Electrical",
+                "desc": "Wiring, panels, lighting"
+            }
+        }
+    },
+    "login": {
+        "title": "Login",
+        "subtitle": "Access your account",
+        "email": "Email",
+        "password": "Password",
+        "back": "Back",
+        "submit": "Login",
+        "required": "Email and password are required",
+        "failed": "Login failed"
+    },
+    "signup": {
+        "title": "Create account",
+        "subtitle": "Sign up to get started",
+        "email": "Email",
+        "password": "Password",
+        "name": "Name",
+        "back": "Back",
+        "submit": "Sign up",
+        "required": "Name, email, and password are required",
+        "failed": "Sign up failed",
+        "exists": "User already exists",
+        "success": "Account created"
+    }
 }
