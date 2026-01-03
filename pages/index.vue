@@ -43,6 +43,30 @@ const categories = computed(() =>
   })),
 )
 const isRTL = computed(() => locale.value?.startsWith('he'))
+const carouselSlide = ref(0)
+
+const constructionImages = [
+  {
+    src: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80',
+    alt: t('home.galleryAlt1'),
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1503389152951-9f343605f61e?auto=format&fit=crop&w=1200&q=80',
+    alt: t('home.galleryAlt2'),
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80',
+    alt: t('home.galleryAlt3'),
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1504309092620-4d0ec726efa5?auto=format&fit=crop&w=1200&q=80',
+    alt: t('home.galleryAlt4'),
+  },
+  {
+    src: 'https://images.unsplash.com/photo-1503389152951-9f343605f61e?auto=format&fit=crop&w=1200&q=80&sat=-20',
+    alt: t('home.galleryAlt5'),
+  },
+]
 
 function adjustQty(key: string, delta: number) {
   if (!auth.user.value) {
@@ -73,6 +97,32 @@ function adjustQty(key: string, delta: number) {
         <q-btn color="primary" :label="t('home.ctaDocs')" href="#contact" unelevated />
         <q-btn color="secondary" flat :label="t('home.ctaModules')" href="#about" />
       </q-card-actions>
+      <q-card-section>
+        <q-card flat bordered>
+          <q-card-section class="text-subtitle1 text-weight-medium">
+            {{ t('home.galleryTitle') }}
+          </q-card-section>
+          <q-carousel
+            v-model="carouselSlide"
+            animated
+            swipeable
+            navigation
+            arrows
+            infinite
+            autoplay
+            :interval="3500"
+            height="280px"
+          >
+            <q-carousel-slide
+              v-for="(img, idx) in constructionImages"
+              :key="idx"
+              :name="idx"
+              :img-src="img.src"
+              :aria-label="img.alt"
+            />
+          </q-carousel>
+        </q-card>
+      </q-card-section>
     </q-card>
 
     <q-card id="about" flat bordered class="q-pa-md">

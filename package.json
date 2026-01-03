@@ -4,20 +4,21 @@
   "packageManager": "pnpm@8.14.1",
   "scripts": {
     "build": "nuxi build",
-    "dev:pwa": "VITE_PLUGIN_PWA=true nuxi dev",
-    "dev": "nuxi dev",
+    "dev:pwa": "NODE_OPTIONS=--no-warnings VITE_PLUGIN_PWA=true nuxi dev",
+    "dev": "NODE_OPTIONS=--no-warnings nuxi dev",
     "generate": "nuxi generate",
     "postinstall": "nuxi prepare",
     "start": "node .output/server/index.mjs",
     "start:generate": "npx serve .output/public",
     "lint": "eslint .",
-    "typecheck": "vue-tsc --noEmit"
+    "typecheck": "NODE_OPTIONS=--no-warnings vue-tsc --noEmit"
   },
   "dependencies": {
     "@casl/ability": "^6.7.5",
     "@casl/vue": "^2.2.5",
     "@nuxtjs/i18n": "^8.5.0",
     "@quasar/extras": "^1.16.11",
+    "@seald-io/nedb": "^4.1.2",
     "@waelio/ustore": "^1.0.8",
     "quasar": "^2.16.4"
   },

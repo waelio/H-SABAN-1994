@@ -17,6 +17,9 @@ dependencies:
   '@quasar/extras':
     specifier: ^1.16.11
     version: 1.17.0
+  '@seald-io/nedb':
+    specifier: ^4.1.2
+    version: 4.1.2
   '@waelio/ustore':
     specifier: ^1.0.8
     version: 1.0.8
@@ -3791,6 +3794,18 @@ packages:
     requiresBuild: true
     dev: true
     optional: true
+
+  /@seald-io/binary-search-tree@1.0.3:
+    resolution: {integrity: sha512-qv3jnwoakeax2razYaMsGI/luWdliBLHTdC6jU55hQt1hcFqzauH/HsBollQ7IR4ySTtYhT+xyHoijpA16C+tA==}
+    dev: false
+
+  /@seald-io/nedb@4.1.2:
+    resolution: {integrity: sha512-bDr6TqjBVS2rDyYM9CPxAnotj5FuNL9NF8o7h7YyFXM7yruqT4ddr+PkSb2mJvvw991bqdftazkEo38gykvaww==}
+    dependencies:
+      '@seald-io/binary-search-tree': 1.0.3
+      localforage: 1.10.0
+      util: 0.12.5
+    dev: false
 
   /@sigstore/bundle@2.1.1:
     resolution: {integrity: sha512-v3/iS+1nufZdKQ5iAlQKcCsoh0jffQyABvYIxKsZQFWc4ubuGjwZklFHpDgV6O6T7vvV78SW5NHI91HFKEcxKg==}

@@ -20,6 +20,9 @@ const localeOptions = computed(() =>
 const drawer = ref(false)
 const isRTL = computed(() => locale.value?.startsWith('he'))
 const metaDescription = computed(() => t('home.aboutBody'))
+const toolbarOrder = computed(() => (isRTL.value
+  ? { menu: 2, title: 3, nav: 1 }
+  : { menu: 1, title: 2, nav: 3 }))
 
 function changeLocale(val: string) {
   locale.value = val
@@ -47,13 +50,24 @@ const year = computed(() => new Date().getFullYear())
             icon="menu"
             class="q-mr-sm text-white"
             aria-label="Toggle navigation"
+            :style="{ order: toolbarOrder.menu }"
             @click="drawer = !drawer"
           />
-          <q-toolbar-title class="column q-gutter-none">
-            <span class="text-weight-bold">{{ t('layout.title') }}</span>
-            <span class="text-caption text-white-8">{{ t('layout.subtitle') }}</span>
+          <q-toolbar-title
+            :class="['column q-gutter-none', isRTL ? 'items-end text-right' : 'items-start text-left']"
+            :style="{ order: toolbarOrder.title }"
+          >
+            <NuxtLink to="/" class="text-white" style="text-decoration: none">
+              <div :class="['column q-gutter-none', isRTL ? 'items-end text-right' : 'items-start text-left']">
+                <span class="text-weight-bold">{{ t('layout.title') }}</span>
+                <span class="text-caption text-white-8">{{ t('layout.subtitle') }}</span>
+              </div>
+            </NuxtLink>
           </q-toolbar-title>
-          <div class="q-gutter-sm row items-center">
+          <div
+            class="q-gutter-sm row items-center"
+            :style="{ order: toolbarOrder.nav, marginLeft: isRTL ? '0' : 'auto', marginRight: isRTL ? 'auto' : '0' }"
+          >
             <q-btn
               v-for="item in navLinks"
               :key="item.to"

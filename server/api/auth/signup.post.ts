@@ -6,7 +6,7 @@ export default defineEventHandler(async (event) => {
     throw createError({ statusCode: 400, statusMessage: 'Missing fields', data: { message: 'Missing fields' } })
 
   try {
-    const user = createUser({
+      const user = await createUser({
       name: body.name,
       email: body.email,
       password: body.password,
