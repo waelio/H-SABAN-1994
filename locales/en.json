@@ -1,21 +1,71 @@
 {
   "layout": {
-    "title": "Nuxt Quasar App",
+    "title": "H. Saban 1994",
+    "subtitle": "Building materials",
     "demo": "Demo layout",
     "copyright": "© {{year}} Nuxt Quasar"
   },
   "nav": {
     "home": "Home",
+    "products": "Products",
+    "tools": "Tools",
+    "inventory": "Inventory",
     "login": "Login",
     "signup": "Sign up"
   },
   "home": {
-    "welcome": "Welcome to Nuxt!",
-    "intro": "Get started by replacing this welcome page with your own code in app.vue or pages/index.vue.",
-    "remove": "Replace NuxtWelcome with your layout and pages.",
-    "ctaDocs": "Get started",
-    "ctaModules": "Modules",
-    "resources": "Resources"
+    "welcome": "H. Saban 1994",
+    "intro": "Building materials with great service.",
+    "remove": "Crafting solid experiences with us.",
+    "ctaDocs": "Contact",
+    "ctaModules": "About",
+    "resources": "Resources",
+    "aboutTitle": "About us",
+    "aboutBody": "Decades of experience supplying cement, steel, tools, plumbing, and electrical goods across Israel.",
+    "contactTitle": "Contact",
+    "contactPhone": "Call",
+    "contactEmail": "Email",
+    "contactAddress": "Visit",
+    "contactPhoneValue": "+972-50-000-0000",
+    "contactEmailValue": "info@hsaban1994.co.il",
+    "contactAddressValue": "Industrial Zone, Israel",
+    "inventory": {
+      "title": "Inventory demo",
+      "total": "Total",
+      "each": "Adjust quantity",
+      "items": {
+        "sand": "Sand",
+        "cement": "Cement",
+        "gravel": "Gravel"
+      }
+    },
+    "categoriesTitle": "Top categories",
+    "categories": {
+      "cement": {
+        "label": "Cement & aggregates",
+        "desc": "Bags, blocks, sand, gravel"
+      },
+      "steel": {
+        "label": "Steel & rebar",
+        "desc": "Reinforcement bars and mesh"
+      },
+      "tools": {
+        "label": "Tools & hardware",
+        "desc": "Hand tools, power tools, fasteners"
+      },
+      "paint": {
+        "label": "Paint & finishing",
+        "desc": "Interior, exterior, primers"
+      },
+      "plumbing": {
+        "label": "Plumbing",
+        "desc": "Pipes, fittings, valves"
+      },
+      "electrical": {
+        "label": "Electrical",
+        "desc": "Wiring, panels, lighting"
+      }
+    }
   },
   "login": {
     "title": "Login",

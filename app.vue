@@ -1,8 +1,14 @@
 <script setup lang="ts">
-import { appName } from '~/constants'
+import { appDescription, appName } from '~/constants'
 
 useHead({
   title: appName,
+  meta: [
+    {
+      name: 'description',
+      content: appDescription,
+    },
+  ],
 })
 </script>
 
@@ -23,7 +29,13 @@ body,
 }
 
 body {
-  font-family: 'Assistant', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family:
+    'Assistant',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
 }
 
 html.dark {

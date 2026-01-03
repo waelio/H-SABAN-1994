@@ -1,21 +1,71 @@
 {
   "layout": {
-    "title": "אפליקציית נוקסט קואזאר",
+    "title": "ח.סבן 1994",
+    "subtitle": "חומרי בניין",
     "demo": "תצוגת הדגמה",
     "copyright": "© {{year}} נוקסט קואזאר"
   },
   "nav": {
     "home": "דף הבית",
+    "products": "מוצרים",
+    "tools": "כלים",
+    "inventory": "מלאי",
     "login": "התחברות",
     "signup": "הרשמה"
   },
   "home": {
-    "welcome": "ברוכים הבאים לנוקסט!",
-    "intro": "התחילו בהחלפת עמוד זה בקוד שלכם ב- app.vue או pages/index.vue.",
-    "remove": "החליפו את NuxtWelcome בפריסה ובדפים שלכם.",
-    "ctaDocs": "התחילו",
-    "ctaModules": "מודולים",
-    "resources": "משאבים"
+    "welcome": "ח.סבן 1994",
+    "intro": "חומרי בניין ושירות מעולה.",
+    "remove": "בונים איתנו חוויות מצוינות.",
+    "ctaDocs": "יצירת קשר",
+    "ctaModules": "אודות",
+    "resources": "משאבים",
+    "aboutTitle": "אודות",
+    "aboutBody": "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל בכל הארץ.",
+    "contactTitle": "יצירת קשר",
+    "contactPhone": "טלפון",
+    "contactEmail": "אימייל",
+    "contactAddress": "כתובת",
+    "contactPhoneValue": "+972-50-000-0000",
+    "contactEmailValue": "info@hsaban1994.co.il",
+    "contactAddressValue": "אזור תעשייה, ישראל",
+    "inventory": {
+      "title": "דמו מלאי",
+      "total": "סה\"כ",
+      "each": "עדכון כמות",
+      "items": {
+        "sand": "חול",
+        "cement": "מלט",
+        "gravel": "חצץ"
+      }
+    },
+    "categoriesTitle": "קטגוריות מובילות",
+    "categories": {
+      "cement": {
+        "label": "מלט וחצצים",
+        "desc": "שקים, בלוקים, חול וחצץ"
+      },
+      "steel": {
+        "label": "פלדה וברזל",
+        "desc": "ברזל לזיון ורשתות"
+      },
+      "tools": {
+        "label": "כלי עבודה ואביזרים",
+        "desc": "כלים ידניים, חשמליים וברגים"
+      },
+      "paint": {
+        "label": "צבע וגמר",
+        "desc": "פנים, חוץ ופריימרים"
+      },
+      "plumbing": {
+        "label": "אינסטלציה",
+        "desc": "צינורות, מחברים ושסתומים"
+      },
+      "electrical": {
+        "label": "חשמל",
+        "desc": "חיווט, לוחות ותאורה"
+      }
+    }
   },
   "login": {
     "title": "התחברות",

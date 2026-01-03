@@ -4,6 +4,7 @@ import { useQuasar } from 'quasar'
 
 const { t } = useI18n()
 const $q = useQuasar()
+const auth = useAuthStore()
 
 definePageMeta({
   layout: 'main',
@@ -27,13 +28,10 @@ async function submit() {
     if (!form.name || !form.email || !form.password)
       throw new Error(t('signup.required'))
 
-    await $fetch('/api/auth/signup', {
-      method: 'POST',
-      body: {
-        name: form.name,
-        email: form.email,
-        password: form.password,
-      },
+    await auth.signup({
+      name: form.name,
+      email: form.email,
+      password: form.password,
     })
 
     success.value = t('signup.success')

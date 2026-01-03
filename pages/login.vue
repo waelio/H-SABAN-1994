@@ -1,13 +1,16 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
+import { useQuasar } from 'quasar'
 
 const { t } = useI18n()
+const $q = useQuasar()
+const auth = useAuthStore()
+const loading = computed(() => auth.loading.value)
 
 definePageMeta({
   layout: 'main',
 })
 
-const loading = ref(false)
 const error = ref('')
 const form = reactive({
   email: '',
@@ -16,29 +19,24 @@ const form = reactive({
 
 async function submit() {
   error.value = ''
-  loading.value = true
   try {
     if (!form.email || !form.password)
       throw new Error(t('login.required'))
 
-    await $fetch('/api/auth/login', {
-      method: 'POST',
-      body: {
-        email: form.email,
-        password: form.password,
-      },
+    await auth.login({
+      email: form.email,
+      password: form.password,
     })
 
+    $q.notify({ type: 'positive', message: t('login.title'), position: 'top' })
     await navigateTo('/')
   }
   catch (err: any) {
     error.value = err?.data?.message || err?.message || t('login.failed')
-  }
-  finally {
-    loading.value = false
+    if (error.value)
+      $q.notify({ type: 'negative', message: error.value, position: 'top' })
   }
 }
-
 </script>
 
 <template>

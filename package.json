@@ -14,9 +14,12 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
+    "@casl/ability": "^6.7.5",
+    "@casl/vue": "^2.2.5",
+    "@nuxtjs/i18n": "^8.5.0",
     "@quasar/extras": "^1.16.11",
-    "quasar": "^2.16.4",
-    "@nuxtjs/i18n": "^8.5.0"
+    "@waelio/ustore": "^1.0.8",
+    "quasar": "^2.16.4"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^2.6.3",
