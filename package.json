@@ -15,7 +15,8 @@
   },
   "dependencies": {
     "@quasar/extras": "^1.16.11",
-    "quasar": "^2.16.4"
+    "quasar": "^2.16.4",
+    "@nuxtjs/i18n": "^8.5.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^2.6.3",

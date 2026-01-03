@@ -3,20 +3,22 @@ definePageMeta({
   layout: 'main',
 })
 
-const resources = [
+const { t } = useI18n()
+
+const resources = computed(() => [
   {
-    title: 'Modules',
-    desc: 'Discover modules to supercharge your Nuxt project.',
+    title: t('home.resources'),
+    desc: t('home.ctaModules'),
     icon: 'widgets',
     href: 'https://nuxt.com/modules',
   },
   {
-    title: 'Documentation',
-    desc: 'Level up with the official Nuxt documentation.',
+    title: t('home.ctaDocs'),
+    desc: t('home.remove'),
     icon: 'menu_book',
     href: 'https://nuxt.com/docs',
   },
-]
+])
 </script>
 
 <template>
@@ -24,18 +26,18 @@ const resources = [
     <q-card flat bordered class="q-pa-lg">
       <q-card-section class="q-gutter-sm">
         <div class="text-weight-bold text-h4">
-          Welcome to Nuxt!
+          {{ t('home.welcome') }}
         </div>
         <div class="text-grey-7 text-subtitle1">
-          Get started by replacing this welcome page with your own code in <code>app.vue</code> or <code>pages/index.vue</code>.
+          {{ t('home.intro') }}
         </div>
         <div class="text-grey-7 text-body2">
-          Remove the default welcome component by swapping out <code>&lt;NuxtWelcome /&gt;</code> with your layout and pages.
+          {{ t('home.remove') }}
         </div>
       </q-card-section>
       <q-card-actions class="q-gutter-sm">
-        <q-btn color="primary" label="Get started" href="https://nuxt.com/docs" target="_blank" unelevated />
-        <q-btn color="secondary" flat label="Modules" href="https://nuxt.com/modules" target="_blank" />
+        <q-btn color="primary" :label="t('home.ctaDocs')" href="https://nuxt.com/docs" target="_blank" unelevated />
+        <q-btn color="secondary" flat :label="t('home.ctaModules')" href="https://nuxt.com/modules" target="_blank" />
       </q-card-actions>
     </q-card>
 

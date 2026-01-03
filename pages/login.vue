@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 
+const { t } = useI18n()
+
 definePageMeta({
   layout: 'main',
 })
@@ -16,22 +18,27 @@ async function submit() {
   error.value = ''
   loading.value = true
   try {
-    // placeholder auth flow
-    await new Promise(resolve => setTimeout(resolve, 600))
     if (!form.email || !form.password)
-      throw new Error('Email and password are required')
+      throw new Error(t('login.required'))
 
-    // In a real app, call your auth API here
-    // navigate to home after success
+    await $fetch('/api/auth/login', {
+      method: 'POST',
+      body: {
+        email: form.email,
+        password: form.password,
+      },
+    })
+
     await navigateTo('/')
   }
   catch (err: any) {
-    error.value = err?.message ?? 'Login failed'
+    error.value = err?.data?.message || err?.message || t('login.failed')
   }
   finally {
     loading.value = false
   }
 }
+
 </script>
 
 <template>
@@ -39,10 +46,10 @@ async function submit() {
     <q-card flat bordered class="q-pa-lg" style="max-width: 420px; width: 100%">
       <q-card-section>
         <div class="text-h6">
-          Login
+          {{ t('login.title') }}
         </div>
         <div class="text-grey-7 text-subtitle2">
-          Access your account
+          {{ t('login.subtitle') }}
         </div>
       </q-card-section>
 
@@ -52,7 +59,7 @@ async function submit() {
         <q-input
           v-model="form.email"
           type="email"
-          label="Email"
+          :label="t('login.email')"
 
           dense outlined
           autocomplete="email"
@@ -61,7 +68,7 @@ async function submit() {
         <q-input
           v-model="form.password"
           type="password"
-          label="Password"
+          :label="t('login.password')"
           outlined
           dense
           autocomplete="current-password"
@@ -73,8 +80,9 @@ async function submit() {
       </q-card-section>
 
       <q-card-actions align="between">
-        <q-btn to="/" flat label="Back" color="primary" :disable="loading" />
-        <q-btn color="primary" unelevated label="Login" :loading="loading" @click="submit" />
+        <q-btn to="/" flat :label="t('login.back')" color="primary" :disable="loading" />
+        <q-btn color="primary" unelevated :label="t('login.submit')" :loading="loading" @click="submit" />
+        <q-btn color="secondary" flat :label="t('nav.signup')" :disable="loading" to="/signup" />
       </q-card-actions>
     </q-card>
   </q-page>

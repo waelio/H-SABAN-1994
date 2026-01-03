@@ -22,6 +22,10 @@ body,
   padding: 0;
 }
 
+body {
+  font-family: 'Assistant', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 html.dark {
   background: #222;
   color: white;
