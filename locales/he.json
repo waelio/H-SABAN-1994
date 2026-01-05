@@ -2,7 +2,12 @@
     "layout": {
         "title": "ח. סבן 1994",
         "subtitle": "חומרי בניין",
-        "demo": "מערך הדגמה"
+        "demo": "מערך הדגמה",
+        "copyright": "© {{year}} נוקסט קואזאר"
+    },
+    "actions": {
+        "remove": "הסר",
+        "add": "הוסף"
     },
     "nav": {
         "home": "דף הבית",
@@ -36,7 +41,7 @@
         "contactAddressValue": "אזור תעשייה, ישראל",
         "inventory": {
             "title": "דמו מלאי",
-            "total": "סה""כ",
+            "total": "סה\"כ",
             "each": "עדכון כמות",
             "items": {
                 "sand": "חול",
@@ -94,103 +99,5 @@
         "failed": "ההרשמה נכשלה",
         "exists": "המשתמש כבר קיים",
         "success": "נוצר חשבון"
-    }
-}{
-    "layout": {
-        "title": "ח.סבן 1994",
-        "subtitle": "חומרי בניין",
-        "demo": "תצוגת הדגמה",
-        "copyright": "© {{year}} נוקסט קואזאר"
-    },
-    "nav": {
-        "home": "דף הבית",
-        "products": "מוצרים",
-        "tools": "כלים",
-        "inventory": "מלאי",
-        "login": "התחברות",
-        "signup": "הרשמה"
-    },
-    "home": {
-        "welcome": "ח.סבן 1994",
-        "intro": "חומרי בניין ושירות מעולה.",
-        "remove": "בונים איתנו חוויות מצוינות.",
-        "ctaDocs": "יצירת קשר",
-        "ctaModules": "אודות",
-        "resources": "משאבים",
-        "galleryTitle": "חומרי בנייה בפעולה",
-        "galleryAlt1": "בלוקי מלט מוערמים באתר",
-        "galleryAlt2": "קורות פלדה ומנוף בנייה",
-        "galleryAlt3": "כלי עבודה על ספסל עבודה",
-        "galleryAlt4": "יציקת בטון טרייה באתר",
-        "galleryAlt5": "מנוף בנייה מעל שלד מבנה",
-        "aboutTitle": "אודות",
-        "aboutBody": "עשרות שנות ניסיון באספקת מלט, פלדה, כלי עבודה, אינסטלציה וחשמל בכל הארץ.",
-        "contactTitle": "יצירת קשר",
-        "contactPhone": "טלפון",
-        "contactEmail": "אימייל",
-        "contactAddress": "כתובת",
-        "contactPhoneValue": "+972-50-000-0000",
-        "contactEmailValue": "info@hsaban1994.co.il",
-        "contactAddressValue": "אזור תעשייה, ישראל",
-        "inventory": {
-            "title": "דמו מלאי",
-            "total": "סה\"כ",
-            "each": "עדכון כמות",
-            "items": {
-                "sand": "חול",
-                "cement": "מלט",
-                "gravel": "חצץ"
-            }
-        },
-        "categoriesTitle": "קטגוריות מובילות",
-        "categories": {
-            "cement": {
-                "label": "מלט וחצצים",
-                "desc": "שקים, בלוקים, חול וחצץ"
-            },
-            "steel": {
-                "label": "פלדה וברזל",
-                "desc": "ברזל לזיון ורשתות"
-            },
-            "tools": {
-                "label": "כלי עבודה ואביזרים",
-                "desc": "כלים ידניים, חשמליים וברגים"
-            },
-            "paint": {
-                "label": "צבע וגמר",
-                "desc": "פנים, חוץ ופריימרים"
-            },
-            "plumbing": {
-                "label": "אינסטלציה",
-                "desc": "צינורות, מחברים ושסתומים"
-            },
-            "electrical": {
-                "label": "חשמל",
-                "desc": "חיווט, לוחות ותאורה"
-            }
-        }
-    },
-    "login": {
-        "title": "התחברות",
-        "subtitle": "כניסה לחשבון",
-        "email": "אימייל",
-        "password": "סיסמה",
-        "back": "חזרה",
-        "submit": "התחבר",
-        "required": "נדרש אימייל וסיסמה",
-        "failed": "ההתחברות נכשלה"
-    },
-    "signup": {
-        "title": "יצירת חשבון",
-        "subtitle": "הירשמו כדי להתחיל",
-        "email": "אימייל",
-        "password": "סיסמה",
-        "name": "שם",
-        "back": "חזרה",
-        "submit": "הרשמה",
-        "required": "נדרשים שם, אימייל וסיסמה",
-        "failed": "ההרשמה נכשלה",
-        "exists": "משתמש כבר קיים",
-        "success": "החשבון נוצר"
     }
 }

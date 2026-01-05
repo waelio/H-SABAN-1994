@@ -57,7 +57,7 @@ function adjustQty(key: string, delta: number) {
               dense
               round
               icon="remove"
-              aria-label="remove"
+              :aria-label="t('actions.remove')"
               color="primary"
               :disable="auth.user.value && !canUpdateInventory"
               @click="adjustQty(item.key, -1)"
@@ -69,7 +69,7 @@ function adjustQty(key: string, delta: number) {
               dense
               round
               icon="add"
-              aria-label="add"
+              :aria-label="t('actions.add')"
               color="primary"
               :disable="auth.user.value && !canUpdateInventory"
               @click="adjustQty(item.key, 1)"
